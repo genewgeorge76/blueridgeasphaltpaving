@@ -71,15 +71,25 @@ export async function getInsightData(slug: string): Promise<InsightData> {
   const matterResult = matter(fileContents)
 
   // Use remark to convert markdown into HTML string
+  // The page template already renders the post title as the page's only <h1>.
+  // Some posts also open with a markdown "# Title" line, which produced a
+  // second <h1>. Demote any level-1 markdown heading in the body to <h2>.
+  const body = matterResult.content.replace(/^# /gm, '## ')
   const processedContent = await remark()
     .use(html)
-    .process(matterResult.content)
+    .process(body)
   const contentHtml = processedContent.toString()
 
   // Combine the data with the id and contentHtml
+  const data = matterResult.data as { title: string; date: string; description?: string; summary?: string; coverImage: string; author?: string }
+  // Older posts carry `summary` instead of `description` in their front matter,
+  // which left those pages with no meta description at all.
+  const description = data.description || data.summary || ''
+
   return {
     slug,
     contentHtml,
-    ...(matterResult.data as { title: string; date: string; description: string; coverImage: string; author?: string }),
+    ...data,
+    description,
   }
 }

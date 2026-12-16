@@ -51,7 +51,8 @@ export async function generateMetadata({ params }: { params: Promise<{ city: str
   if (!parsedCity) return { title: 'Service Area Not Found' };
 
   return {
-    title: `Asphalt Paving in ${parsedCity.full} | Blue Ridge`,
+    title: `Asphalt Paving in ${parsedCity.full}`,
+    alternates: { canonical: `/service/${resolvedParams.city}` },
     description: `The leading 4th-generation asphalt paving contractor serving ${parsedCity.full}. We engineer heavy-duty rural driveways, commercial parking lots, and tar and chip surfacing to survive the Appalachian climate.`,
     keywords: `Asphalt Paving ${parsedCity.full}, Driveway Paving ${parsedCity.full}, Commercial Paving ${parsedCity.full}, Tar and Chip ${parsedCity.full}, Sealcoating ${parsedCity.full}, Paving Contractor ${parsedCity.full}`,
   }

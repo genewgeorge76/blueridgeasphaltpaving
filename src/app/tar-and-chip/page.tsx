@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import VisualProofGallery from '@/components/VisualProofGallery'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/tar-and-chip' },
   title: 'Tar and Chip Paving Contractors Virginia | Chip Seal Driveways',
   description: 'Top-rated tar and chip paving contractors in Virginia. We build heavy-duty chip seal rural driveways and farm roads from Roanoke to Charlottesville.',
   keywords: 'Tar and Chip paving, Chip Seal Driveway, Rural Driveway Paving, Farm Road Paving, Virginia Tar and Chip, Macadam Paving',

@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import OrbitalMap from '@/components/os/OrbitalMap'
 
 export const metadata: Metadata = {
+  robots: { index: false, follow: false },
   title: 'Command Center | JWorden OS',
   description: 'Private administration portal and orbital estimator.',
 }

@@ -15,7 +15,8 @@ export async function generateMetadata(
   const resolvedParams = await params
   const insightData = await getInsightData(resolvedParams.slug)
   return {
-    title: `${insightData.title} | Blue Ridge Estate Paving Case Studies`,
+    title: insightData.title,
+    alternates: { canonical: `/insights/${resolvedParams.slug}` },
     description: insightData.description,
   }
 }

@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import VisualProofGallery from '@/components/VisualProofGallery'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/asphalt-milling' },
   title: 'Asphalt Milling & Profiling | Virginia Commercial Paving',
   description: 'Precision asphalt milling and profiling. We remove deteriorated pavement to strict VDOT tolerances before structural resurfacing. J. Worden & Sons.',
 }

@@ -5,6 +5,7 @@ import VisualProofGallery from '@/components/VisualProofGallery'
 import { ShieldCheck, HardHat, Compass } from 'lucide-react'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/residential-driveways' },
   title: 'Steep Mountain Driveway Paving | Blue Ridge Estate Paving',
   description: 'We specialize in heavy-duty asphalt paving and Tar & Chip solutions for steep Appalachian residential driveways. 80,000lb-rated commercial engineering for your private estate.',
 }
