@@ -3,7 +3,8 @@ import type { Metadata } from 'next'
 import Image from 'next/image'
 
 export const metadata: Metadata = {
-  title: 'Engineering Insights & Case Studies | Blue Ridge Estate Paving',
+  alternates: { canonical: '/insights' },
+  title: 'Engineering Insights & Case Studies',
   description: 'Technical breakdowns, case studies, and engineering insights from Virginia\'s premier commercial paving contractor.',
 }
 

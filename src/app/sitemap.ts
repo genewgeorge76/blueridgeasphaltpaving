@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/asphalt-milling',
     '/sealcoating-maintenance',
     '/insights',
+    '/our-legacy',
   ]
 
   // Local SEO Silo Pages (Domination Engine) - now maps all 60 cities

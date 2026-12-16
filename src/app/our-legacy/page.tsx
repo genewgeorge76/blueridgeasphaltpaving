@@ -4,7 +4,8 @@ import Image from 'next/image'
 import AIEstimationForm from '@/components/AIEstimationForm'
 
 export const metadata: Metadata = {
-  title: 'Our Legacy | 4th Generation Appalachian Paving | Blue Ridge Estate Paving',
+  alternates: { canonical: '/our-legacy' },
+  title: 'Our Legacy | 4th Generation Appalachian Paving',
   description: 'Founded in 1984, Blue Ridge Estate Paving is a 4th-generation family business specializing in heavy-duty structural paving across the Virginia Highlands.',
 }
 

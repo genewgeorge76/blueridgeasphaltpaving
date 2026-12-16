@@ -2,6 +2,7 @@ import type { Metadata } from 'next'
 import VisualProofGallery from '@/components/VisualProofGallery'
 
 export const metadata: Metadata = {
+  alternates: { canonical: '/commercial-paving' },
   title: 'Commercial Asphalt Paving in Virginia | Heavy-Duty HMA Overlays',
   description: 'National-grade commercial asphalt paving. We engineer heavy-duty Hot Mix Asphalt (HMA) parking lots for 80,000lb fleet traffic. J. Worden & Sons.',
 }
